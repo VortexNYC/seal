@@ -60,11 +60,3 @@ binding = "LOADER"
 
 [env.production.triggers]
 # See base [triggers] — no scheduled work exists yet.
-
-[[env.production.routes]]
-pattern = "seal.nyc"
-custom_domain = true
-
-[[env.production.routes]]
-pattern = "www.seal.nyc"
-custom_domain = true

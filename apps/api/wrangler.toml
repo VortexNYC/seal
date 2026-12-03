@@ -110,10 +110,6 @@ new_sqlite_classes = ["JobRunner"]
 [env.production.triggers]
 crons = ["0 9 * * *", "*/5 * * * *"]
 
-[[env.production.routes]]
-pattern = "api.seal.nyc"
-custom_domain = true
-
 # ── Self-host (your Cloudflare account) ──────────────────────────────────────
 # Auto-provisions D1 + R2 on first `wrangler deploy --env selfhost` (wrangler ≥4.45).
 # No Vortex resource IDs. No custom domains. workers.dev only.
