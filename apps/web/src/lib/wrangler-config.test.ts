@@ -57,12 +57,8 @@ describe("seal-web wrangler custom-domain routes", () => {
     expect(production?.name).toBe("seal-web");
   });
 
-  test("preserves the app.seal.nyc production custom domain", () => {
-    const appRoute = production?.routes?.find(
-      (r) => r.pattern === "app.seal.nyc"
-    );
-    expect(appRoute, "app.seal.nyc route must be preserved").toBeDefined();
-    expect(appRoute?.custom_domain).toBe(true);
+  test("production has no lapsing custom domains (VOR-710)", () => {
+    expect(production?.routes ?? []).toEqual([]);
   });
 
   test("every route uses custom_domain (not a route pattern script)", () => {
