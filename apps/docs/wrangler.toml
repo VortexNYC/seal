@@ -17,7 +17,3 @@ preview_urls = true
 
 [env.production.observability]
 enabled = true
-
-[[env.production.routes]]
-pattern = "docs.seal.nyc"
-custom_domain = true

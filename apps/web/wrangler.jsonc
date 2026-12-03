@@ -22,12 +22,6 @@
     "production": {
       "name": "seal-web",
       "preview_urls": true,
-      "routes": [
-        {
-          "pattern": "app.seal.nyc",
-          "custom_domain": true,
-        },
-      ],
     },
     // Self-host on your account — workers.dev, no Vortex custom domain.
     // Distinct name from production seal-web so Vortex-account mistakes are safe.
