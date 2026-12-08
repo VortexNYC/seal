@@ -21,7 +21,7 @@ permissions:
 jobs:
   ci:
     name: ci
-    runs-on: blacksmith-4vcpu-ubuntu-2204
+    runs-on: ubuntu-22.04
     timeout-minutes: 15
     steps:
       - name: Checkout
