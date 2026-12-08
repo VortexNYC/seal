@@ -29,7 +29,7 @@ permissions:
 jobs:
   dogfood:
     name: Hosted dogfood
-    runs-on: jog
+    runs-on: ubuntu-22.04
     timeout-minutes: 15
     steps:
       - name: Checkout
